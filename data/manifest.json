@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-27",
+  "categories": {
+    "standing": { "label": "站姿", "folder": "assets/poses/standing" },
+    "sitting": { "label": "坐姿", "folder": "assets/poses/sitting" },
+    "squatting": { "label": "蹲姿", "folder": "assets/poses/squatting" },
+    "kneeling": { "label": "跪姿", "folder": "assets/poses/kneeling" },
+    "lying": { "label": "卧姿", "folder": "assets/poses/lying" },
+    "dynamic": { "label": "动态", "folder": "assets/poses/dynamic" },
+    "hands": { "label": "手部", "folder": "assets/poses/hands" }
+  },
+  "viewpoints": {
+    "front": "正面",
+    "side": "侧面",
+    "back": "背面",
+    "three-quarter": "四分之三侧",
+    "top": "俯视"
+  },
+  "poses": [
+    {
+      "id": "standing-001",
+      "title": "自然站立 · 正面",
+      "path": "assets/poses/standing/standing-001.svg",
+      "category": "standing",
+      "viewpoint": "front",
+      "people": 1,
+      "tags": ["自然站立", "放松", "全身"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "standing-002",
+      "title": "叉腰站立 · 侧面",
+      "path": "assets/poses/standing/standing-002.svg",
+      "category": "standing",
+      "viewpoint": "side",
+      "people": 1,
+      "tags": ["叉腰", "自信", "全身"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "sitting-001",
+      "title": "端坐 · 正面",
+      "path": "assets/poses/sitting/sitting-001.svg",
+      "category": "sitting",
+      "viewpoint": "front",
+      "people": 1,
+      "tags": ["端坐", "椅子", "全身"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "squatting-001",
+      "title": "深蹲 · 侧面",
+      "path": "assets/poses/squatting/squatting-001.svg",
+      "category": "squatting",
+      "viewpoint": "side",
+      "people": 1,
+      "tags": ["深蹲", "健身", "全身"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "kneeling-001",
+      "title": "单膝跪 · 侧面",
+      "path": "assets/poses/kneeling/kneeling-001.svg",
+      "category": "kneeling",
+      "viewpoint": "side",
+      "people": 1,
+      "tags": ["单膝跪", "求婚动作", "全身"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "lying-001",
+      "title": "侧卧 · 侧面",
+      "path": "assets/poses/lying/lying-001.svg",
+      "category": "lying",
+      "viewpoint": "side",
+      "people": 1,
+      "tags": ["侧卧", "休息", "全身"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "dynamic-001",
+      "title": "奔跑 · 侧面",
+      "path": "assets/poses/dynamic/dynamic-001.svg",
+      "category": "dynamic",
+      "viewpoint": "side",
+      "people": 1,
+      "tags": ["奔跑", "运动", "高速动态"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "dynamic-002",
+      "title": "跳跃 · 正面",
+      "path": "assets/poses/dynamic/dynamic-002.svg",
+      "category": "dynamic",
+      "viewpoint": "front",
+      "people": 1,
+      "tags": ["跳跃", "欢呼", "全身"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "hands-001",
+      "title": "手掌张开",
+      "path": "assets/poses/hands/hands-001.svg",
+      "category": "hands",
+      "viewpoint": "front",
+      "people": 1,
+      "tags": ["手部", "张开", "特写"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "hands-002",
+      "title": "握持动作",
+      "path": "assets/poses/hands/hands-002.svg",
+      "category": "hands",
+      "viewpoint": "front",
+      "people": 1,
+      "tags": ["手部", "握持", "特写"],
+      "placeholder": true,
+      "source": "",
+      "license": "CC-BY-SA-4.0",
+      "addedAt": "2026-11-27"
+    }
+  ]
+}
