@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#f4f6f8"/>
+  <text x="48" y="80" font-family="sans-serif" font-size="26" fill="#94a3b8" letter-spacing="6">SITTING</text>
+  <g fill="none" stroke="#94a3b8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 486 L620 486"/>
+    <path d="M620 486 L620 300"/>
+  </g>
+  <g fill="none" stroke="#2b3440" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M400 214 L400 478"/>
+    <path d="M400 255 L330 330 L338 470"/>
+    <path d="M400 255 L470 330 L462 470"/>
+    <path d="M400 478 L580 500 L580 780"/>
+    <path d="M400 478 L220 500 L220 780"/>
+  </g>
+  <circle cx="400" cy="170" r="44" fill="#2b3440"/>
+  <text x="400" y="900" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="700" fill="#1f2937">端坐 · 正面</text>
+  <text x="400" y="948" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#e11d48">占位示例 PLACEHOLDER · 请替换为真实参考图</text>
+</svg>
